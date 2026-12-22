@@ -1,0 +1,5 @@
+name: Validate
+on: [push, pull_request]
+jobs:
+  validate:
+    uses: eSahitya/infra/.github/workflows/validate-book.yml@main
