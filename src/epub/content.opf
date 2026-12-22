@@ -21,7 +21,8 @@
 		<meta property="schema:accessibilityFeature">unlocked</meta>
 		<meta property="schema:accessibilityHazard">none</meta>
 		<dc:title id="title">गोदान</dc:title>
-		<meta property="file-as" refines="#title">Godan</meta>
+		<meta property="file-as" refines="#title">Godaan</meta>
+		<meta property="dcterms:alternative" refines="#title">Godaan</meta>
 		<dc:subject id="subject-1">Novels</dc:subject>
 				<meta property="schema:genre">Fiction</meta>
 		<meta property="schema:abstract">Hori, a poor tenant farmer, goes into debt for the cow he has always dreamed of, while a second story follows the educated city set of Lucknow.</meta>
